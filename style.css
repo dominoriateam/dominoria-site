@@ -23,14 +23,6 @@ body {
   display: flex;
   justify-content: center;
   padding: 60px 20px;
-  animation: candle 6s infinite;
-}
-
-@keyframes candle {
-  0%, 100% { filter: brightness(1); }
-  45% { filter: brightness(0.96); }
-  50% { filter: brightness(1.02); }
-  55% { filter: brightness(0.97); }
 }
 
 .page {
@@ -39,7 +31,6 @@ body {
   max-width: 720px;
   padding: 70px 60px 60px 100px;
   background:
-    radial-gradient(circle at 85% 12%, rgba(120, 80, 30, 0.18) 0 38px, transparent 40px),
     repeating-linear-gradient(transparent 0 31px, var(--line) 31px 32px),
     linear-gradient(135deg, var(--paper) 0%, var(--paper-dark) 100%);
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7), inset 0 0 80px rgba(90, 60, 20, 0.35);
@@ -57,15 +48,13 @@ body {
 
 .logo { display: block; max-width: 260px; margin: 0 auto 24px; filter: sepia(0.4) contrast(1.1); }
 
-h1, h2, .hand { font-family: 'Caveat', cursive; font-weight: 700; }
+h1, h2 { font-family: 'Caveat', cursive; font-weight: 700; }
 h1 { font-size: 3.2rem; line-height: 1.1; margin-bottom: 16px; }
 h2 { font-size: 2rem; margin: 32px 0 0; color: var(--blood); }
 
-p, li { font-size: 1.15rem; margin-bottom: 0; }
+p, li { font-size: 1.15rem; }
 p + p { margin-top: 32px; }
-ul { padding-left: 22px; margin-top: 0; }
-
-.tagline { font-style: italic; color: var(--ink-soft); }
+ul { padding-left: 22px; }
 
 nav {
   display: flex;
@@ -77,17 +66,6 @@ nav {
 
 a { color: var(--blood); text-decoration: none; border-bottom: 1px dashed var(--blood); }
 a:hover { color: #a02828; }
-
-.strike { text-decoration: line-through; color: var(--ink-soft); }
-
-.note {
-  font-family: 'Caveat', cursive;
-  font-size: 1.5rem;
-  color: var(--blood);
-  transform: rotate(-2deg);
-  display: inline-block;
-  margin-top: 32px;
-}
 
 footer {
   margin-top: 64px;
