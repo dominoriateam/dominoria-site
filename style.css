@@ -64,6 +64,8 @@ nav {
   font-size: 1.5rem;
 }
 
+.lang { margin-left: auto; }
+
 a { color: var(--blood); text-decoration: none; border-bottom: 1px dashed var(--blood); }
 a:hover { color: #a02828; }
 
