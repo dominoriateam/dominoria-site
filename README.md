@@ -12,13 +12,6 @@ Publicado via GitHub Pages em: https://dominoriateam.github.io/dominoria-site/
 | Suporte | `support.html` | URL de suporte da App Store |
 | Política de Privacidade | `privacy.html` | URL de privacidade da App Store |
 
-## Privacidade
-
-O Dominória não coleta, armazena nem compartilha dados pessoais. Todo o progresso do jogo fica salvo localmente no Mac do jogador.
-
-## Contato
-
-Dúvidas ou problemas: [dominoriateam@gmail.com](mailto:dominoriateam@gmail.com)
-
+Versão em inglês em `en/`, com os mesmos nomes de arquivo.
 
 © 2026 Dominória. Todos os direitos reservados.
