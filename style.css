@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+  --desk: #14100d;
+  --paper: #e9dfc7;
+  --paper-dark: #d8cba9;
+  --ink: #2b2118;
+  --ink-soft: #5a4a3a;
+  --line: rgba(70, 90, 130, 0.18);
+  --margin: rgba(150, 40, 40, 0.45);
+  --blood: #7a1d1d;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 170, 80, 0.12), transparent 60%),
+    radial-gradient(ellipse at center, #1e1712 0%, var(--desk) 70%);
+  font-family: 'IM Fell English', Georgia, serif;
+  color: var(--ink);
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  animation: candle 6s infinite;
+}
+
+@keyframes candle {
+  0%, 100% { filter: brightness(1); }
+  45% { filter: brightness(0.96); }
+  50% { filter: brightness(1.02); }
+  55% { filter: brightness(0.97); }
+}
+
+.page {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  padding: 70px 60px 60px 100px;
+  background:
+    radial-gradient(circle at 85% 12%, rgba(120, 80, 30, 0.18) 0 38px, transparent 40px),
+    repeating-linear-gradient(transparent 0 31px, var(--line) 31px 32px),
+    linear-gradient(135deg, var(--paper) 0%, var(--paper-dark) 100%);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7), inset 0 0 80px rgba(90, 60, 20, 0.35);
+  transform: rotate(-0.6deg);
+  line-height: 32px;
+}
+
+.page::before {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0; left: 70px;
+  width: 2px;
+  background: var(--margin);
+}
+
+.logo { display: block; max-width: 260px; margin: 0 auto 24px; filter: sepia(0.4) contrast(1.1); }
+
+h1, h2, .hand { font-family: 'Caveat', cursive; font-weight: 700; }
+h1 { font-size: 3.2rem; line-height: 1.1; margin-bottom: 16px; }
+h2 { font-size: 2rem; margin: 32px 0 0; color: var(--blood); }
+
+p, li { font-size: 1.15rem; margin-bottom: 0; }
+p + p { margin-top: 32px; }
+ul { padding-left: 22px; margin-top: 0; }
+
+.tagline { font-style: italic; color: var(--ink-soft); }
+
+nav {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+  font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+}
+
+a { color: var(--blood); text-decoration: none; border-bottom: 1px dashed var(--blood); }
+a:hover { color: #a02828; }
+
+.strike { text-decoration: line-through; color: var(--ink-soft); }
+
+.note {
+  font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+  color: var(--blood);
+  transform: rotate(-2deg);
+  display: inline-block;
+  margin-top: 32px;
+}
+
+footer {
+  margin-top: 64px;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  text-align: right;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .page { padding: 50px 24px 40px 56px; transform: none; }
+  .page::before { left: 40px; }
+  h1 { font-size: 2.5rem; }
+}
