@@ -18,7 +18,7 @@ O Dominória não coleta, armazena nem compartilha dados pessoais. Todo o progre
 
 ## Contato
 
-Dúvidas ou problemas: [seu-email@exemplo.com](mailto:seu-email@exemplo.com)
+Dúvidas ou problemas: [dominoriateam@gmail.com](mailto:dominoriateam@gmail.com)
 
 
 © 2026 Dominória. Todos os direitos reservados.
