@@ -1,84 +1,117 @@
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IM+Fell+English:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=Alegreya:ital,wght@0,400;0,500;1,400&display=swap');
 
 :root {
-  --desk: #14100d;
-  --paper: #e9dfc7;
-  --paper-dark: #d8cba9;
-  --ink: #2b2118;
-  --ink-soft: #5a4a3a;
-  --line: rgba(70, 90, 130, 0.18);
-  --margin: rgba(150, 40, 40, 0.45);
-  --blood: #7a1d1d;
+  color-scheme: dark;
+  --wood: #2b170e;
+  --dark: #140b07;
+  --bone: #ece2cc;
+  --bone-dim: #b9ab90;
+  --flame: #f0b35c;
+  --blood: #c0493d;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
 
+html { background: var(--dark); }
+
+/* The table: one pool of candlelight on dark wood, darkness at the edges */
 body {
+  position: relative;
   min-height: 100vh;
   background:
-    radial-gradient(ellipse at 50% 0%, rgba(255, 170, 80, 0.12), transparent 60%),
-    radial-gradient(ellipse at center, #1e1712 0%, var(--desk) 70%);
-  font-family: 'IM Fell English', Georgia, serif;
-  color: var(--ink);
-  display: flex;
-  justify-content: center;
-  padding: 60px 20px;
+    radial-gradient(ellipse 60% 45% at 50% 22%, rgba(240, 179, 92, 0.16), transparent 70%),
+    radial-gradient(ellipse 90% 80% at 50% 30%, var(--wood), var(--dark) 80%);
+  color: var(--bone);
+  font: 1.125rem/1.7 'Alegreya', Georgia, serif;
+  padding: 0 max(20px, 5vw);
+  overflow-x: clip;
 }
-
-.page {
-  position: relative;
-  width: 100%;
-  max-width: 720px;
-  padding: 70px 60px 60px 100px;
-  background:
-    repeating-linear-gradient(transparent 0 31px, var(--line) 31px 32px),
-    linear-gradient(135deg, var(--paper) 0%, var(--paper-dark) 100%);
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7), inset 0 0 80px rgba(90, 60, 20, 0.35);
-  transform: rotate(-0.6deg);
-  line-height: 32px;
-}
-
-.page::before {
+body::before {
   content: '';
   position: absolute;
-  top: 0; bottom: 0; left: 70px;
-  width: 2px;
-  background: var(--margin);
+  inset: 0 0 auto;
+  height: 70vh;
+  background: radial-gradient(ellipse 40% 50% at 50% 20%, rgba(240, 179, 92, 0.09), transparent 70%);
+  pointer-events: none;
+  animation: flicker 5s ease-in-out infinite;
+}
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  30% { opacity: 0.7; }
+  45% { opacity: 0.95; }
+  70% { opacity: 0.8; }
 }
 
-.logo { display: block; max-width: 260px; margin: 0 auto 24px; filter: sepia(0.4) contrast(1.1); }
-
-h1, h2 { font-family: 'Caveat', cursive; font-weight: 700; }
-h1 { font-size: 3.2rem; line-height: 1.1; margin-bottom: 16px; }
-h2 { font-size: 2rem; margin: 32px 0 0; color: var(--blood); }
-
-p, li { font-size: 1.15rem; }
-p + p { margin-top: 32px; }
-ul { padding-left: 22px; }
-
-nav {
+/* Top bar */
+.bar {
+  position: relative;
+  max-width: 880px;
+  margin: 0 auto;
   display: flex;
-  gap: 24px;
-  margin-bottom: 32px;
-  font-family: 'Caveat', cursive;
-  font-size: 1.5rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 28px;
+  padding: 24px 0;
+}
+.brand { font: 700 1.6rem/1 'Grenze Gotisch', serif; color: var(--bone); }
+nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+nav a, .lang a { color: var(--bone-dim); }
+nav a:hover, .lang a:hover, nav a[aria-current] { color: var(--flame); }
+.lang { margin-left: auto; display: flex; gap: 10px; color: var(--bone-dim); }
+.lang [aria-current] { color: var(--bone); border-bottom: 1px solid var(--flame); }
+
+a { color: var(--flame); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--flame); outline-offset: 3px; border-radius: 2px; }
+
+/* Content column */
+main {
+  position: relative;
+  max-width: 34em;
+  margin: 0 auto;
+  padding: clamp(32px, 7vw, 72px) 0 72px;
 }
 
-.lang { margin-left: auto; }
+/* The one bold thing: a big tile lying in the light */
+.tile {
+  display: block;
+  width: min(100%, 460px);
+  height: auto;
+  margin: 0 auto clamp(40px, 7vw, 64px);
+  transform: rotate(-7deg);
+  filter: drop-shadow(18px 26px 18px rgba(0, 0, 0, 0.7));
+}
 
-a { color: var(--blood); text-decoration: none; border-bottom: 1px dashed var(--blood); }
-a:hover { color: #a02828; }
+h1, h2 { font-family: 'Grenze Gotisch', serif; font-weight: 700; line-height: 1.05; color: var(--bone); }
+.home h1 { font-size: clamp(3.5rem, 13vw, 6.5rem); letter-spacing: -0.01em; }
+.doc h1 { font-size: clamp(2.5rem, 8vw, 3.75rem); margin-bottom: 8px; }
+h2 { font-size: 1.75rem; font-weight: 500; margin: 2.2em 0 0.4em; color: var(--flame); }
+
+p + p { margin-top: 1em; }
+.lede { font-size: 1.35rem; font-style: italic; color: var(--bone-dim); margin: 8px 0 32px; }
+.store { color: var(--flame); }
+.meta { color: var(--bone-dim); font-style: italic; }
+
+ul { padding-left: 1.2em; }
+li::marker { color: var(--flame); }
+li + li { margin-top: 0.3em; }
+dt { font-weight: 500; margin-top: 1em; }
+dd { color: var(--bone-dim); }
 
 footer {
-  margin-top: 64px;
+  position: relative;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 0 40px;
+  border-top: 1px solid rgba(236, 226, 204, 0.12);
   font-size: 0.95rem;
-  color: var(--ink-soft);
-  text-align: right;
-  font-style: italic;
+  color: var(--bone-dim);
 }
 
 @media (max-width: 600px) {
-  .page { padding: 50px 24px 40px 56px; transform: none; }
-  .page::before { left: 40px; }
-  h1 { font-size: 2.5rem; }
+  .lang { margin-left: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before { animation: none; }
 }

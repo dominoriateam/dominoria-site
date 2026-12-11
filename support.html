@@ -7,17 +7,18 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="page">
+  <header class="bar">
+    <a class="brand" href="index.html">Dominória</a>
     <nav>
       <a href="index.html">início</a>
-      <a href="support.html">suporte</a>
+      <a href="support.html" aria-current="page">suporte</a>
       <a href="privacy.html">privacidade</a>
-      <span class="lang"><strong>PT</strong> | <a href="en/support.html" lang="en">EN</a></span>
     </nav>
-
+    <span class="lang"><span aria-current="true">PT</span> <a href="en/support.html" lang="en">EN</a></span>
+  </header>
+  <main class="doc">
     <h1>Suporte</h1>
     <p>Encontrou um problema ou tem alguma dúvida? Mande um e-mail para <a href="mailto:dominoriateam@gmail.com">dominoriateam@gmail.com</a>.</p>
-
     <h2>O que incluir no e-mail</h2>
     <ul>
       <li>Modelo do Mac e versão do macOS</li>
@@ -25,12 +26,14 @@
       <li>O que aconteceu e como reproduzir</li>
       <li>Prints ou vídeo, se tiver</li>
     </ul>
-
     <h2>Perguntas frequentes</h2>
-    <p><strong>Perco meu progresso se apagar o jogo?</strong><br>Sim. O progresso fica salvo apenas no seu Mac.</p>
-    <p><strong>Precisa de internet?</strong><br>Não. O jogo funciona offline.</p>
-
-    <footer>Dominória · 2026</footer>
+    <dl>
+      <dt>Perco meu progresso se apagar o jogo?</dt>
+      <dd>Sim. O progresso fica salvo apenas no seu Mac.</dd>
+      <dt>Precisa de internet?</dt>
+      <dd>Não. O jogo funciona offline.</dd>
+    </dl>
   </main>
+  <footer>Desenvolvido na Apple Developer Academy, Manaus, 2026</footer>
 </body>
 </html>
