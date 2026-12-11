@@ -2,7 +2,7 @@
 
 Site estático do **Dominória**, um jogo de dominó com atmosfera de terror para macOS, desenvolvido na Apple Developer Academy (Eldorado, Manaus).
 
-Publicado via GitHub Pages em: https://dominoriateam.github.io/dominoria-site/
+Publicado no Vercel em: https://dominoria.vercel.app
 
 ## Páginas
 
