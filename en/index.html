@@ -8,26 +8,30 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <main class="page">
+  <header class="bar">
+    <a class="brand" href="index.html">Dominória</a>
     <nav>
-      <a href="index.html">home</a>
+      <a href="index.html" aria-current="page">home</a>
       <a href="support.html">support</a>
       <a href="privacy.html">privacy</a>
-      <span class="lang"><a href="../index.html" lang="pt-BR">PT</a> | <strong>EN</strong></span>
     </nav>
-
+    <span class="lang"><span aria-current="true">EN</span> <a href="../index.html" lang="pt-BR">PT</a></span>
+  </header>
+  <main class="home">
+    <svg class="tile" viewBox="0 0 420 210" role="img" aria-label="Six-four domino tile">
+      <defs><linearGradient id="bone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4ecd8"/><stop offset="1" stop-color="#d3c6a8"/></linearGradient></defs>
+      <rect x="4" y="4" width="412" height="202" rx="22" fill="url(#bone)" stroke="#b8a882" stroke-width="2"/>
+      <path d="M210 26v158" stroke="#2a1d14" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="210" cy="105" r="7" fill="#8a7a5a"/>
+      <g fill="#1a120d"><circle cx="56" cy="58" r="17"/><circle cx="107" cy="58" r="17"/><circle cx="158" cy="58" r="17"/><circle cx="56" cy="152" r="17"/><circle cx="107" cy="152" r="17"/><circle cx="158" cy="152" r="17"/><circle cx="262" cy="58" r="17"/><circle cx="364" cy="58" r="17"/><circle cx="262" cy="152" r="17"/><circle cx="364" cy="152" r="17"/></g>
+    </svg>
     <h1>Dominória</h1>
-    <p>A horror-themed dominoes game for macOS.</p>
-
-    <h2>About</h2>
+    <p class="lede">A horror-themed dominoes game for macOS.</p>
     <p>You play dominoes against a mysterious opponent at a candlelit table. As the matches go on, the rules start to change.</p>
-
-    <h2>Available on</h2>
-    <p>Mac App Store</p>
-    <p><a href="https://testflight.apple.com/join/914HwFDF">Try the TestFlight beta</a></p>
-    <p><img src="../testflight-qr.svg" alt="QR code to join the Dominória TestFlight beta" width="160" height="160"></p>
-
-    <footer>Developed at the Apple Developer Academy, Manaus · 2026</footer>
+    <p class="store">Available on the Mac App Store.</p>
+    <p class="store"><a href="https://testflight.apple.com/join/914HwFDF">Try the TestFlight beta</a></p>
+    <p><img class="qr" src="../testflight-qr.svg" alt="QR code to join the Dominória TestFlight beta" width="160" height="160"></p>
   </main>
+  <footer>Developed at the Apple Developer Academy, Manaus, 2026</footer>
 </body>
 </html>
